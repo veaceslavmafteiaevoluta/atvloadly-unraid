@@ -20,8 +20,10 @@ Security: use a dedicated Apple ID, never your main account. The web UI has no a
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/templates/atvloadly.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/icons/atvloadly.png</Icon>
-  <Screenshot>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/screenshots/home_en.png</Screenshot>
-  <Screenshot>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/screenshots/install_en.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/screenshots/home.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/screenshots/home-dark.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/screenshots/install.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/screenshots/add-device.png</Screenshot>
   <ExtraParams>--hostname=atvloadly --security-opt seccomp=unconfined --ulimit core=0 --restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>

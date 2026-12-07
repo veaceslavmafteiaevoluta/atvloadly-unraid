@@ -8,8 +8,12 @@ This repository only contains the Unraid template; the Docker image is
 
 ## Screenshots
 
-![Home](screenshots/home_en.png)
-![Install](screenshots/install_en.png)
+![Installed apps and paired devices](screenshots/home.png)
+![Dark theme](screenshots/home-dark.png)
+![Install from a GitHub source](screenshots/install.png)
+![Pair an Apple TV or iPhone](screenshots/add-device.png)
+
+Screenshots from a real instance, with device names, IPs and accounts replaced.
 
 ## Install
 
@@ -41,5 +45,4 @@ Then *Docker → Add Container → Template: atvloadly*.
 
 ## License
 
-Template files: MIT (see `LICENSE`). The icon and screenshots come from the
-atvloadly project. atvloadly itself is AGPL-3.0, by bitxeno.
+Template files: MIT (see `LICENSE`). The icon comes from the atvloadly project. atvloadly itself is AGPL-3.0, by bitxeno.
