@@ -9,11 +9,11 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/veaceslavmafteiaevoluta/atvloadly-unraid/issues</Support>
   <Project>https://github.com/bitxeno/atvloadly</Project>
-  <Overview>atvloadly is a web service to sideload IPA apps on Apple TV. It uses Impactor under the hood and automatically refreshes installed apps so they keep working.&#xD;
+  <Overview>atvloadly is a web service to sideload IPA apps on Apple TV and iPhone. It uses Impactor under the hood and automatically refreshes installed apps so they keep working.&#xD;
 &#xD;
-Features: Apple TV pairing, automatic app refresh, tracking of GitHub releases and AltStore sources, multiple Apple ID accounts, signing with your own P12 certificate and provisioning profile.&#xD;
+Features: Apple TV and iPhone pairing, automatic app refresh, tracking of GitHub releases and AltStore sources, multiple Apple ID accounts, signing with your own P12 certificate and provisioning profile.&#xD;
 &#xD;
-Requirements: the container uses the host avahi-daemon (mDNS) through the D-Bus and avahi sockets, which Unraid already provides. The Apple TV must be on the same LAN as the server. If it is not discovered, enable Privileged mode in the advanced view.&#xD;
+Requirements: the container uses the host avahi-daemon (mDNS) through the D-Bus and avahi sockets, which Unraid already provides. The Apple TV or iPhone must be on the same LAN as the server. If a device is not discovered, enable Privileged mode in the advanced view.&#xD;
 &#xD;
 Security: use a dedicated Apple ID, never your main account. The web UI has no authentication: keep it on a trusted network.</Overview>
   <Category>Tools:Utilities Network:Other</Category>
@@ -23,7 +23,7 @@ Security: use a dedicated Apple ID, never your main account. The web UI has no a
   <ExtraParams>--hostname=atvloadly --security-opt seccomp=unconfined --ulimit core=0 --restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
-  <Requires>avahi-daemon running on the host (default on Unraid). The Apple TV must be on the same network as the Unraid server.</Requires>
+  <Requires>avahi-daemon running on the host (default on Unraid). The Apple TV or iPhone must be on the same network as the Unraid server.</Requires>
   <Config Name="WebUI Port" Target="80" Default="5533" Mode="tcp" Description="Port of the atvloadly web interface." Type="Port" Display="always" Required="true" Mask="false">5533</Config>
   <Config Name="AppData" Target="/data" Default="/mnt/user/appdata/atvloadly" Mode="rw" Description="Database, settings, pairing records and signing keys (back this folder up)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/atvloadly</Config>
   <Config Name="D-Bus socket" Target="/var/run/dbus" Default="/var/run/dbus" Mode="rw" Description="Host D-Bus, needed to talk to avahi-daemon. Do not change." Type="Path" Display="advanced" Required="true" Mask="false">/var/run/dbus</Config>
