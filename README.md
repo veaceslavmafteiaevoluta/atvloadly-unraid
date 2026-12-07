@@ -6,6 +6,11 @@ Unraid Community Applications template for [atvloadly](https://github.com/bitxen
 This repository only contains the Unraid template; the Docker image is
 `bitxeno/atvloadly`, maintained upstream by bitxeno.
 
+## Screenshots
+
+![Home](screenshots/home_en.png)
+![Install](screenshots/install_en.png)
+
 ## Install
 
 Search **atvloadly** in the Apps tab (Community Applications).
@@ -36,5 +41,5 @@ Then *Docker → Add Container → Template: atvloadly*.
 
 ## License
 
-Template files: MIT (see `LICENSE`). The icon is derived from the atvloadly
-project artwork. atvloadly itself is AGPL-3.0, by bitxeno.
+Template files: MIT (see `LICENSE`). The icon and screenshots come from the
+atvloadly project. atvloadly itself is AGPL-3.0, by bitxeno.
