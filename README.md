@@ -1,0 +1,34 @@
+# atvloadly – Unraid template
+
+Unraid Community Applications template for [atvloadly](https://github.com/bitxeno/atvloadly)
+(sideload IPA apps on Apple TV, with automatic refresh).
+
+This repository only contains the Unraid template; the Docker image is
+`bitxeno/atvloadly`, maintained upstream by bitxeno.
+
+## Install
+
+Search **atvloadly** in the Apps tab (Community Applications).
+
+Manual install, before the template is listed:
+
+```bash
+wget -O /boot/config/plugins/dockerMan/templates-user/my-atvloadly.xml \
+  https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/templates/atvloadly.xml
+```
+
+Then *Docker → Add Container → Template: atvloadly*.
+
+## Notes
+
+- Unraid already runs `avahi-daemon`; the container uses it through
+  `/var/run/dbus` and `/var/run/avahi-daemon`. Check with
+  `ls /var/run/avahi-daemon/socket`.
+- Apple TV not found: enable *Privileged* in the advanced view, restart the
+  Apple TV and enter pairing mode again.
+- Use a dedicated Apple ID. The web UI has no authentication.
+
+## Support
+
+- Template issues: this repository
+- atvloadly issues: https://github.com/bitxeno/atvloadly/issues
