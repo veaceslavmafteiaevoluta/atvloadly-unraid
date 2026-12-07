@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CommunityApplications>
+  <Profile>Unraid template for atvloadly (bitxeno/atvloadly), a web service to sideload and automatically refresh IPA apps on Apple TV. The template uses the official upstream image unchanged. Template issues: this repository's GitHub issues. Application issues: https://github.com/bitxeno/atvloadly/issues</Profile>
+  <Icon>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/icons/atvloadly.png</Icon>
+  <WebPage>https://github.com/veaceslavmafteiaevoluta/atvloadly-unraid</WebPage>
+</CommunityApplications>

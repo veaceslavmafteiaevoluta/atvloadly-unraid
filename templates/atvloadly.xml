@@ -7,14 +7,16 @@
   <MyIP/>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com/bitxeno/atvloadly/issues</Support>
+  <Support>https://github.com/veaceslavmafteiaevoluta/atvloadly-unraid/issues</Support>
   <Project>https://github.com/bitxeno/atvloadly</Project>
-  <Overview>atvloadly is a web service to sideload IPA apps on Apple TV. It uses Impactor under the hood and automatically refreshes installed apps so they stay usable over time.[br][br]
-Features: Apple TV pairing, automatic app refresh, tracking of GitHub releases / AltStore sources, multiple Apple ID accounts, signing with your own P12 certificate + provisioning profile.[br][br]
-[b]Requirements:[/b] the container talks to the host's avahi-daemon (mDNS) through the D-Bus and avahi sockets, which Unraid already provides. The Apple TV must be on the same LAN as the server.[br][br]
-[b]Security:[/b] use a dedicated "burner" Apple ID, never your main account. The web UI has no authentication: keep it on a trusted network.[br][br]
-If your Apple TV is not discovered, try enabling Privileged mode (advanced view).</Overview>
-  <Category>Tools: Network:Other</Category>
+  <Overview>atvloadly is a web service to sideload IPA apps on Apple TV. It uses Impactor under the hood and automatically refreshes installed apps so they keep working.&#xD;
+&#xD;
+Features: Apple TV pairing, automatic app refresh, tracking of GitHub releases and AltStore sources, multiple Apple ID accounts, signing with your own P12 certificate and provisioning profile.&#xD;
+&#xD;
+Requirements: the container uses the host avahi-daemon (mDNS) through the D-Bus and avahi sockets, which Unraid already provides. The Apple TV must be on the same LAN as the server. If it is not discovered, enable Privileged mode in the advanced view.&#xD;
+&#xD;
+Security: use a dedicated Apple ID, never your main account. The web UI has no authentication: keep it on a trusted network.</Overview>
+  <Category>Tools:Utilities Network:Other</Category>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/templates/atvloadly.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/icons/atvloadly.png</Icon>

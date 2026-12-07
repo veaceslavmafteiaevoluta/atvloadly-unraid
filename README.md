@@ -30,5 +30,10 @@ Then *Docker → Add Container → Template: atvloadly*.
 
 ## Support
 
-- Template issues: this repository
+- Template issues: https://github.com/veaceslavmafteiaevoluta/atvloadly-unraid/issues
 - atvloadly issues: https://github.com/bitxeno/atvloadly/issues
+
+## License
+
+Template files: MIT (see `LICENSE`). The icon is derived from the atvloadly
+project artwork. atvloadly itself is AGPL-3.0, by bitxeno.
