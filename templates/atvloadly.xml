@@ -17,7 +17,7 @@ If your Apple TV is not discovered, try enabling Privileged mode (advanced view)
   <Category>Tools: Network:Other</Category>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/templates/atvloadly.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/bitxeno/atvloadly/master/web/static/public/apple-touch-icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/veaceslavmafteiaevoluta/atvloadly-unraid/main/icons/atvloadly.png</Icon>
   <ExtraParams>--hostname=atvloadly --security-opt seccomp=unconfined --ulimit core=0 --restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
