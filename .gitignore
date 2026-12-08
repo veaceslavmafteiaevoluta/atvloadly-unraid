@@ -2,7 +2,6 @@
 .venv/
 node_modules/
 package-lock.json
-tools/screenshots/anonymize.json
 icons/*_dark.png
 icons/*_light.png
 docs/
